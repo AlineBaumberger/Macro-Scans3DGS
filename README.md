@@ -2,7 +2,7 @@
 
 Un portfolio de différents spécimens d'insectes photographiés en macro, puis transformés en modèles 3D interactifs grâce au Gaussian Splatting.
 
-**Site :** https://alinebaumberger.github.io/portfolio-scans/
+**Site :** https://alinebaumberger.github.io/Macro-Scans3DGS/
 
 Par Aline Baumberger, Reepost.
 
