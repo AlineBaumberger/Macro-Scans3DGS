@@ -392,18 +392,30 @@ footer{
   margin: 0 auto 5vh;
 }
 .gallery-section .head .eyebrow{ margin-bottom: 10px; }
-.gallery{
+
+#d-gallery{
   max-width: var(--maxw);
   margin: 0 auto;
+}
+.gallery-group-title{
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  font-weight: 500;
+  margin: 5vh 0 2vh;
+}
+.gallery-group-title:first-child{ margin-top: 0; }
+.gallery-grid{
   display:grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2px;
   background: var(--line);
 }
 @media (max-width: 760px){
-  .gallery{ grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
 }
-.gallery img{
+.gallery-grid img{
   width:100%; height:100%;
   aspect-ratio: 1/1;
   object-fit: cover;
