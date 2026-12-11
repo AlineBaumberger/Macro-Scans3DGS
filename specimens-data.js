@@ -89,8 +89,8 @@ const SPECIMENS = [
   {
     id: "03",
     name: "Guêpe",
-    latin: "Cetonia aurata",
-    family: "Cetoniinae",
+    latin: "Vespidae",
+    family: "Hymenoptera",
     thumb: "assets/photos/guepe.png",
     splat: "assets/models/specimen_guepe.spz",
     description: "Reconstruction par Gaussian Splatting réalisée à partir d'une série de prises de vue macro. Le modèle restitue les ailes, les poils et même son pollen sur la patte arrière !",
